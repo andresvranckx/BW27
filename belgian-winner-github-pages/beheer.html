@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="nl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex">
+<title>Beheer – Belgian Winner</title>
+<link rel="icon" href="images/favicon.png">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&display=swap">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header><div class="bar"><a class="logo" href="index.html">Belgian Winner<span class="yr">2027</span></a><nav><a href="index.html">Terug naar de website</a></nav></div></header>
+<main>
+<h2>Beheer</h2>
+<div class="note">
+<h3>Zo plaats je een bericht</h3>
+<p>1. Schrijf je bericht hieronder en klik op <b>Toevoegen</b>.</p>
+<p>2. Klik op <b>Download posts.js</b>.</p>
+<p>3. Ga op GitHub naar de map <b>js</b>. Upload het bestand en vervang het oude <b>posts.js</b>.</p>
+<p>4. Na ongeveer een minuut staat je bericht online.</p>
+</div>
+<div class="note">
+<h3 id="ft">Nieuw bericht</h3>
+<label for="t">Titel</label><input id="t">
+<label for="d">Datum</label><input id="d" type="date">
+<label for="x">Tekst (laat een lege regel tussen alinea's)</label><textarea id="x"></textarea>
+<div class="row" style="margin-top:1rem"><button class="btn" id="save" type="button">Toevoegen</button><button class="btn sec" id="cancel" type="button" hidden>Annuleren</button></div>
+<p class="meta" id="msg"></p>
+</div>
+<h3>Alle berichten</h3>
+<div id="list"></div>
+<div class="note" style="margin-top:1.5rem">
+<h3>Je nieuwe posts.js</h3>
+<div class="row"><button class="btn" id="dl" type="button">Download posts.js</button><button class="btn sec" id="cp" type="button">Kopieer tekst</button></div>
+<label for="out">Inhoud</label><textarea id="out" readonly style="min-height:160px"></textarea>
+</div>
+</main>
+<footer>Belgian Winner 2027 · Beheer</footer>
+<script src="js/posts.js"></script>
+<script src="js/beheer.js"></script>
+</body>
+</html>
